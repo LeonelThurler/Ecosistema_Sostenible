@@ -1,0 +1,17 @@
+# Compilados
+*.class
+/build/
+/dist/
+/out/
+
+# NetBeans (configuracion local)
+/nbproject/private/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Editores / sistema
+.vscode/
+.DS_Store
+Thumbs.db
