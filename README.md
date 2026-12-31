@@ -101,6 +101,7 @@ src/
 - `principal.java`: lee los parámetros, muestra el mapa inicial y ejecuta el ciclo de generaciones.
 - `verificador.java`: valida los valores de `w`, `h`, `s`, `n`, arma la matriz (fija o aleatoria) y la imprime con iconos.
 - `reglas.java`: contiene las reglas del ecosistema, separadas en métodos con Javadoc (búsqueda de agua/árboles/animales en vecindades, movimiento, reproducción).
+- `LICENSE`: licencia MIT del proyecto.
 
 ## Conceptos aplicados
 
@@ -114,3 +115,7 @@ src/
 
 **Franco Leonel Thurler** — Estudiante de Ingeniería en Software Comercial, Jala University.
 [GitHub](https://github.com/LeonelThurler) · [LinkedIn](https://linkedin.com/in/franco-leonel-thurler-ab5905361)
+
+## Licencia
+
+Este proyecto se distribuye bajo licencia MIT. Ver [LICENSE](LICENSE).
